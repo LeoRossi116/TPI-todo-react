@@ -1,16 +1,24 @@
-# React + Vite
+# To-Do List in React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Applicazione To-Do List realizzata con **React** e **Vite** a partire dal Laboratorio 10.1 della dispensa di TPSIT (Settimana 8 — `useState`).
 
-Currently, two official plugins are available:
+## Funzionalità
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Aggiunta di nuovi task tramite form e input controllato (senza task vuoti).
+- Completamento di un task cliccando sul suo titolo.
+- Modifica rapida del titolo di un task (`✎`), con salvataggio su `Invio` o perdita del focus (`onBlur`).
+- Eliminazione di un task (`×`).
+- Contatore dei task totali e completati.
+- Salvataggio automatico su `localStorage` (chiave `todo-tasks`).
 
-## React Compiler
+## Struttura del progetto (`src/`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+src/
+├── components/
+│   ├── TodoInput.jsx
+│   ├── TodoItem.jsx
+│   └── TodoList.jsx
+├── App.jsx
+├── index.css
+└── main.jsx
